@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffcedf">
+  <meta name="description" content="Fordel felling og øking jevnt, regn ut strikkefasthet og garnmengde, og hold tellingen på omgangene.">
+  <title>Julestrikk – Din lille strikkehjelper</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./art.js"></script>
+  <script defer src="./math.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header>
+    <canvas id="winter" aria-hidden="true"></canvas>
+    <div class="brand">
+      <h1>Julestrikk</h1>
+      <p>Din lille strikkehjelper <svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 19 1.5 9A5.5 5.5 0 0 1 10 2.3 5.5 5.5 0 0 1 18.5 9Z"/></svg></p>
+    </div>
+  </header>
+  <nav aria-label="Strikkeverktøy"><div id="tabs"></div></nav>
+  <main>
+    <section class="card" id="settings" aria-labelledby="tool-title"></section>
+    <section class="card" id="result" aria-labelledby="result-title" tabindex="-1"></section>
+    <noscript>Slå på JavaScript for å bruke Julestrikk.</noscript>
+  </main>
+  <footer aria-hidden="true"><canvas id="trim"></canvas></footer>
+  <dialog aria-labelledby="manual-title">
+    <h2 id="manual-title">Kopier teksten</h2>
+    <p>Velg «Kopier» på enheten din.</p>
+    <textarea readonly aria-label="Tekst til kopiering"></textarea>
+    <form method="dialog"><button class="primary">Lukk</button></form>
+  </dialog>
+</body>
+</html>
